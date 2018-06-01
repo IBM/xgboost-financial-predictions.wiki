@@ -16,7 +16,7 @@ This Code Pattern will guide you through how to use XGBoost, Scikit Learn and Py
 
 ## Author
 
-* [Alok Singh](https://www.)
+* [Alok Singh](https://www.linkedin.com/in/alok-singh-b708705/) and [Rich Hagarty](https://developer.ibm.com/code/advocates/rich.hagarty/)
 
 ## Code
 
