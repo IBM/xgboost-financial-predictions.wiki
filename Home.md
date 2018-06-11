@@ -1,6 +1,6 @@
 # Short Name
 
-Analyze bank marketing data to gain insights into client purchases
+Analyze bank marketing data using XGBoost to gain insights into client purchases
 
 # Short Description
 
