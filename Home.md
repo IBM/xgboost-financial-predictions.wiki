@@ -71,7 +71,7 @@ This Code Pattern will walk the user through the following conceptual steps:
 
 ## Blog
 
-COMING SOON!
+https://github.ibm.com/IBMCode/IBMCodeContent/issues/998
 
 ## Links
 
